@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0b0f;
+  --surface: #111218;
+  --surface2: #181a23;
+  --surface3: #1f2130;
+  --border: #2a2d3e;
+  --border2: #363a52;
+  --text: #e8eaf2;
+  --text2: #8b8fa8;
+  --text3: #545770;
+}
+
+.light {
+  --bg: #f0f2f8;
+  --surface: #ffffff;
+  --surface2: #f5f6fc;
+  --surface3: #eaecf5;
+  --border: #d8daea;
+  --border2: #c0c4d8;
+  --text: #1a1d2e;
+  --text2: #5a5f7a;
+  --text3: #9098b4;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+  transition: background 0.3s, color 0.3s;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 4px; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.page-enter { animation: fadeUp 0.3s ease; }
+.cat-food        { background: rgba(240,192,64,0.15);  color: #f0c040; }
+.cat-transport   { background: rgba(77,159,255,0.15);  color: #4d9fff; }
+.cat-salary      { background: rgba(34,192,122,0.15);  color: #22c07a; }
+.cat-shopping    { background: rgba(242,92,110,0.15);  color: #f25c6e; }
+.cat-utilities   { background: rgba(167,139,250,0.15); color: #a78bfa; }
+.cat-entertainment { background: rgba(108,99,255,0.15); color: #9b94ff; }
+.cat-health      { background: rgba(77,159,255,0.12);  color: #4d9fff; }
+.cat-freelance   { background: rgba(34,192,122,0.15);  color: #22c07a; }
+.cat-other       { background: var(--surface3);        color: var(--text2); }
+.card-balance::before  { --card-accent: #6c63ff; }
+.card-income::before   { --card-accent: #22c07a; }
+.card-expense::before  { --card-accent: #f25c6e; }
+.card-savings::before  { --card-accent: #f0c040; }
+
